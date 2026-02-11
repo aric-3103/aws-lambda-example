@@ -1,0 +1,7 @@
+## This is the Simple Spring boot project where we,
+Deploy Spring Boot Serverless CRUD API to AWS Lambda 🔥 | API Gateway on AWS cloud.
+
+## About the Template.yml file:
+The template.yml file is simplifies the deployment process by automating the setup of necessary AWS resources
+and configuration which required to host a spring boot app to serverless API on AWs lambda
+
